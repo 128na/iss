@@ -18,7 +18,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: copy env
-        run: cp .env.ci .env
+        # makeobj の場所はディストリのバージョンで変わるので、パッケージから探して .env に入れる
+        run: |
+          cp .env.ci .env
+          makeobj=$(dpkg -L simutrans-makeobj | grep -E '/makeobj$' | head -n 1)
+          echo "makeobj: ${makeobj}"
+          test -x "${makeobj}"
+          sed -i "s#^MAKEOBJ_PATH=.*#MAKEOBJ_PATH=${makeobj}#" .env
 
       - name: setup python
         uses: actions/setup-python@v5
@@ -47,7 +53,13 @@ jobs:
         uses: actions/checkout@v4
 
       - name: copy env
-        run: cp .env.ci .env
+        # makeobj の場所はディストリのバージョンで変わるので、パッケージから探して .env に入れる
+        run: |
+          cp .env.ci .env
+          makeobj=$(dpkg -L simutrans-makeobj | grep -E '/makeobj$' | head -n 1)
+          echo "makeobj: ${makeobj}"
+          test -x "${makeobj}"
+          sed -i "s#^MAKEOBJ_PATH=.*#MAKEOBJ_PATH=${makeobj}#" .env
 
       - name: setup python
         uses: actions/setup-python@v5
