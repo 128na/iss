@@ -85,10 +85,13 @@ def manipulatePixcels(
         return getCache(key)
 
     resultImage = Image.new(image.mode, image.size)
+    # Pillow 12.1 以降は getdata() が非推奨（14 で削除）。新旧どちらでも動くようにする
+    pixels = image.get_flattened_data() if hasattr(
+        image, 'get_flattened_data') else image.getdata()
     resultImage.putdata(list(map(
         lambda d: manipulatePixcel(
             d, eraseTransparent, replaceSpecialColor, eraseColor),
-        image.getdata()
+        pixels
     )))
     putCache(key, resultImage)
 

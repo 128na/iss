@@ -15,18 +15,23 @@ jobs:
         run: sudo apt install -y simutrans-makeobj
 
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: copy env
         run: cp .env.ci .env
 
       - name: setup python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
           python-version: "3.x"
 
       - name: install python deps
         run: pip install -r python_dependencies.txt
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
 
       - name: make pak files
         run: npm ci && npm run build_py
@@ -39,18 +44,23 @@ jobs:
         run: sudo apt install -y simutrans-makeobj
 
       - name: Checkout
-        uses: actions/checkout@v2
+        uses: actions/checkout@v4
 
       - name: copy env
         run: cp .env.ci .env
 
       - name: setup python
-        uses: actions/setup-python@v2
+        uses: actions/setup-python@v5
         with:
           python-version: "3.x"
 
       - name: install python deps
         run: pip install -r python_dependencies.txt
+
+      - name: setup node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
 
       - name: make pak files
         run: npm ci && npm run release
@@ -59,7 +69,7 @@ jobs:
         run: cp -r ./extra/* ./release && cp ./docs/thumbnail.png ./release && cp LICENSE ./release && cp ./src/compat.tab ./release && zip -r release.zip ./release
 
       - name: Release
-        uses: softprops/action-gh-release@v1
+        uses: softprops/action-gh-release@v2
         with:
           prerelease: ${{ startsWith(github.ref, 'refs/tags/test') }}
           files: |
