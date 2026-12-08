@@ -1,0 +1,326 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/road_tunnel.ai",
+  "artboards": [
+    {
+      "name": "アートボード 128",
+      "rect": [0, 768, 1024, -1280]
+    }
+  ],
+  "totals": {
+    "layers": 13,
+    "pathItems": 441,
+    "groupItems": 73,
+    "compoundPathItems": 20,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "おなまえ",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 6,
+      "own_counts": {
+        "PathItem": 6,
+        "GroupItem": 9,
+        "CompoundPathItem": 18
+      },
+      "own_bounds": [23.243, 782.196, 424, 580],
+      "children": [],
+      "total_items": 6,
+      "total_bounds": [23.243, 782.196, 424, 580],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [21.243, 784.196, 426, 578],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "しま前",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 10,
+      "own_counts": {
+        "GroupItem": 20,
+        "PathItem": 130
+      },
+      "own_bounds": [63.944, 640, 960, 544],
+      "children": [],
+      "total_items": 10,
+      "total_bounds": [63.944, 640, 960, 544],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [61.944, 642, 962, 542],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "とん前",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 17,
+      "own_counts": {
+        "PathItem": 17
+      },
+      "own_bounds": [64, 640, 960, -34],
+      "children": [],
+      "total_items": 17,
+      "total_bounds": [64, 640, 960, -34],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 642, 962, -36],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "暗",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 2,
+      "own_counts": {
+        "GroupItem": 1,
+        "PathItem": 3
+      },
+      "own_bounds": [320, 384, 704, 288],
+      "children": [],
+      "total_items": 2,
+      "total_bounds": [320, 384, 704, 288],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [318, 386, 706, 286],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "明",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 2,
+      "own_counts": {
+        "GroupItem": 1,
+        "PathItem": 3
+      },
+      "own_bounds": [64, 384, 960, 288],
+      "children": [],
+      "total_items": 2,
+      "total_bounds": [64, 384, 960, 288],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 386, 962, 286],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "法面",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "GroupItem": 2,
+        "PathItem": 2,
+        "PluginItem": 4
+      },
+      "own_bounds": [50.666, 393.334, 973.333, 278.666],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [50.666, 393.334, 973.333, 278.666],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [48.666, 395.334, 975.333, 276.666],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "しま",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 14,
+      "own_counts": {
+        "GroupItem": 28,
+        "PathItem": 152
+      },
+      "own_bounds": [63.944, 640, 960, 318],
+      "children": [],
+      "total_items": 14,
+      "total_bounds": [63.944, 640, 960, 318],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [61.944, 642, 962, 316],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "とん",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 25,
+      "own_counts": {
+        "PathItem": 25
+      },
+      "own_bounds": [64, 640, 960, -34],
+      "children": [],
+      "total_items": 25,
+      "total_bounds": [64, 640, 960, -34],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 642, 962, -36],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "8",
+      "name": "白線",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "GroupItem": 6,
+        "PathItem": 12,
+        "CompoundPathItem": 2
+      },
+      "own_bounds": [56, 606.75, 456, 284],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [56, 606.75, 456, 284],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [54, 608.75, 458, 282],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "9",
+      "name": "路面",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "PathItem": 4
+      },
+      "own_bounds": [56, 612, 456, 284],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [56, 612, 456, 284],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [54, 614, 458, 282],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "10",
+      "name": "わくわく",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 6,
+      "own_counts": {
+        "PathItem": 16,
+        "GroupItem": 5
+      },
+      "own_bounds": [63.958, 128, 480.022, 31.965],
+      "children": [],
+      "total_items": 6,
+      "total_bounds": [63.958, 128, 480.022, 31.965],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [61.958, 130, 482.022, 29.965],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "11",
+      "name": "わく",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 1,
+        "PathItem": 3
+      },
+      "own_bounds": [63.95, 96.05, 128.05, 64],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [63.95, 96.05, 128.05, 64],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [61.95, 98.05, 130.05, 62],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "12",
+      "name": "レイヤー 11",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 768, 1024, -1280],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 768, 1024, -1280],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 770, 1026, -1282],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2, 784.196, 1026, -1282],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

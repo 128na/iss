@@ -1,0 +1,164 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/road_sign2.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [256, 256, 1536, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 6,
+    "pathItems": 246,
+    "groupItems": 58,
+    "compoundPathItems": 0,
+    "textFrames": 109,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "支柱",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 40,
+      "own_counts": {
+        "GroupItem": 40,
+        "PathItem": 80
+      },
+      "own_bounds": [640, -99, 1408, -2530],
+      "children": [],
+      "total_items": 40,
+      "total_bounds": [640, -99, 1408, -2530],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [638, -97, 1410, -2532],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "前面",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 183,
+      "own_counts": {
+        "GroupItem": 15,
+        "PathItem": 147,
+        "TextFrame": 109
+      },
+      "own_bounds": [-35, 595, 2045, -2003],
+      "children": [],
+      "total_items": 183,
+      "total_bounds": [-35, 595, 2045, -2003],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-37, 597, 2047, -2005],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "背面",
+      "visible": false,
+      "locked": false,
+      "printable": true,
+      "own_items": 3,
+      "own_counts": {
+        "GroupItem": 3,
+        "PathItem": 18
+      },
+      "own_bounds": [352, -144, 416, -1744],
+      "children": [],
+      "total_items": 3,
+      "total_bounds": [352, -144, 416, -1744],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [350, -142, 418, -1746],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "標識",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 24,
+      "own_counts": {
+        "PluginItem": 24
+      },
+      "own_bounds": [580, -89.5, 1468, -2019],
+      "children": [],
+      "total_items": 24,
+      "total_bounds": [580, -89.5, 1468, -2019],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [578, -87.5, 1470, -2021],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "位置確認用",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "PluginItem": 4
+      },
+      "own_bounds": [576.062, -160.031, 1471.938, -223.969],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [576.062, -160.031, 1471.938, -223.969],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [574.062, -158.031, 1473.938, -225.969],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [256, 256, 1536, -2560],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [256, 256, 1536, -2560],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [254, 258, 1538, -2562],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-37, 597, 2047, -2562],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

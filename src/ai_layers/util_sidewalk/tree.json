@@ -1,0 +1,50 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_sidewalk.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2560, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 1,
+    "pathItems": 12,
+    "groupItems": 0,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "texture",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 12,
+      "own_counts": {
+        "PathItem": 12
+      },
+      "own_bounds": [0, 0, 128, -768],
+      "children": [],
+      "total_items": 12,
+      "total_bounds": [0, 0, 128, -768],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 130, -770],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2, 2, 130, -770],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

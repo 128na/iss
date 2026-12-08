@@ -1,0 +1,122 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/icon_way1.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 4096, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 4,
+    "pathItems": 1855,
+    "groupItems": 544,
+    "compoundPathItems": 24,
+    "textFrames": 64,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "文字",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 43,
+      "own_counts": {
+        "TextFrame": 43
+      },
+      "own_bounds": [4, -1.44, 3600, -2064.488],
+      "children": [],
+      "total_items": 43,
+      "total_bounds": [4, -1.44, 3600, -2064.488],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [2, 0.56, 3602, -2066.488],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "コンテンツ",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 240,
+      "own_counts": {
+        "GroupItem": 464,
+        "PathItem": 1424,
+        "PluginItem": 16,
+        "CompoundPathItem": 24
+      },
+      "own_bounds": [0, -8, 4000, -2190.5],
+      "children": [],
+      "total_items": 240,
+      "total_bounds": [0, -8, 4000, -2190.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -6, 4002, -2192.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "アイコン下地",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PathItem": 63,
+        "TextFrame": 1
+      },
+      "own_bounds": [-164, 0, 3616, -2080],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [-164, 0, 3616, -2080],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-166, 2, 3618, -2082],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "アイコン配置標準",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 100,
+      "own_counts": {
+        "TextFrame": 20,
+        "GroupItem": 80,
+        "PathItem": 320
+      },
+      "own_bounds": [0, 0, 4096, -2560],
+      "children": [],
+      "total_items": 100,
+      "total_bounds": [0, 0, 4096, -2560],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 4098, -2562],
+        "png_scale_percent": 99.902,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-166, 2, 4098, -2562],
+    "png_scale_percent": 96.06,
+    "png": true
+  },
+  "errors": []
+}

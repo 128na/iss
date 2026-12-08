@@ -1,0 +1,188 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/debug_describe.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2048]
+    }
+  ],
+  "totals": {
+    "layers": 7,
+    "pathItems": 193,
+    "groupItems": 133,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "陰影",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 8,
+      "own_counts": {
+        "GroupItem": 8,
+        "PathItem": 8
+      },
+      "own_bounds": [88, -1436, 936, -1748],
+      "children": [],
+      "total_items": 8,
+      "total_bounds": [88, -1436, 936, -1748],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [86, -1434, 938, -1750],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "yellow",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 29,
+      "own_counts": {
+        "PathItem": 38,
+        "GroupItem": 28
+      },
+      "own_bounds": [0, -172, 937, -1824],
+      "children": [],
+      "total_items": 29,
+      "total_bounds": [0, -172, 937, -1824],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -170, 939, -1826],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "green",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 29,
+      "own_counts": {
+        "PathItem": 38,
+        "GroupItem": 28
+      },
+      "own_bounds": [0, -172, 937, -1824],
+      "children": [],
+      "total_items": 29,
+      "total_bounds": [0, -172, 937, -1824],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -170, 939, -1826],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "blue",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 29,
+      "own_counts": {
+        "PathItem": 38,
+        "GroupItem": 28
+      },
+      "own_bounds": [0, -172, 937, -1824],
+      "children": [],
+      "total_items": 29,
+      "total_bounds": [0, -172, 937, -1824],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -170, 939, -1826],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "red",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 29,
+      "own_counts": {
+        "PathItem": 38,
+        "GroupItem": 28
+      },
+      "own_bounds": [0, -172, 937, -1824],
+      "children": [],
+      "total_items": 29,
+      "total_bounds": [0, -172, 937, -1824],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -170, 939, -1826],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "レイヤー 3",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 13,
+      "own_counts": {
+        "GroupItem": 13,
+        "PathItem": 32
+      },
+      "own_bounds": [-240, -160, -16, -661.657],
+      "children": [],
+      "total_items": 13,
+      "total_bounds": [-240, -160, -16, -661.657],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-242, -158, -14, -663.657],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -1792],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -1792],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -1794],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-242, 2, 1026, -1826],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

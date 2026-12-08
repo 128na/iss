@@ -1,0 +1,492 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/rail_pier.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2560, -1536]
+    }
+  ],
+  "totals": {
+    "layers": 16,
+    "pathItems": 6749,
+    "groupItems": 2099,
+    "compoundPathItems": 38,
+    "textFrames": 70,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "レイヤー 19",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 55,
+        "PathItem": 177,
+        "TextFrame": 70
+      },
+      "own_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "色見本",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 1,
+        "PathItem": 6,
+        "CompoundPathItem": 1
+      },
+      "own_bounds": [874, -545, 912, -579],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [874, -545, 912, -579],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [872, -543, 914, -581],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "カーブ試作",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 11,
+      "own_counts": {
+        "PathItem": 11
+      },
+      "own_bounds": [1406, -601.5, 1728.28, -688.14],
+      "children": [],
+      "total_items": 11,
+      "total_bounds": [1406, -601.5, 1728.28, -688.14],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [1404, -599.5, 1730.28, -690.14],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "中央分離帯 前",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 24,
+      "own_counts": {
+        "GroupItem": 98,
+        "PathItem": 214
+      },
+      "own_bounds": [125.937, -121.5, 2178, -929.034],
+      "children": [],
+      "total_items": 24,
+      "total_bounds": [125.937, -121.5, 2178, -929.034],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [123.937, -119.5, 2180, -931.034],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "中央分離帯 後",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 27,
+      "own_counts": {
+        "GroupItem": 95,
+        "PathItem": 216
+      },
+      "own_bounds": [62, -89.5, 2242, -897.034],
+      "children": [],
+      "total_items": 27,
+      "total_bounds": [62, -89.5, 2242, -897.034],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [60, -87.5, 2244, -899.034],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "側壁表 中",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 12,
+      "own_counts": {
+        "GroupItem": 8,
+        "PathItem": 32
+      },
+      "own_bounds": [1664, -116, 1920, -161],
+      "children": [
+        {
+          "path": "5-0",
+          "name": "側面線 表のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 6,
+          "own_counts": {
+            "PathItem": 6
+          },
+          "own_bounds": [1665.944, -119.888, 1918.056, -158.112],
+          "children": [],
+          "total_items": 6,
+          "total_bounds": [1665.944, -119.888, 1918.056, -158.112],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [1663.944, -117.888, 1920.056, -160.112],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 18,
+      "total_bounds": [1664, -116, 1920, -161],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [1662, -114, 1922, -163],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "側壁表",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 161,
+      "own_counts": {
+        "PathItem": 412,
+        "GroupItem": 96
+      },
+      "own_bounds": [126, -115, 2176, -929],
+      "children": [
+        {
+          "path": "6-0",
+          "name": "側面線 表",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 143,
+          "own_counts": {
+            "PathItem": 234,
+            "GroupItem": 34
+          },
+          "own_bounds": [125.912, -119.888, 2174.056, -1441],
+          "children": [],
+          "total_items": 143,
+          "total_bounds": [125.912, -119.888, 2174.056, -1441],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [123.912, -117.888, 2176.056, -1443],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 304,
+      "total_bounds": [125.912, -115, 2176, -1441],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [124, -113, 2178, -931],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "側壁奥 中",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 10,
+      "own_counts": {
+        "PathItem": 28,
+        "GroupItem": 8
+      },
+      "own_bounds": [1408, -83, 2176, -128],
+      "children": [
+        {
+          "path": "7-0",
+          "name": "側面線 奥のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 6,
+          "own_counts": {
+            "PathItem": 6
+          },
+          "own_bounds": [1407.944, -86.888, 2176.056, -125.112],
+          "children": [],
+          "total_items": 6,
+          "total_bounds": [1407.944, -86.888, 2176.056, -125.112],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [1405.944, -84.888, 2178.056, -127.112],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 16,
+      "total_bounds": [1407.944, -83, 2176.056, -128],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [1406, -81, 2178, -130],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "8",
+      "name": "側壁奥",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 152,
+      "own_counts": {
+        "PathItem": 378,
+        "GroupItem": 99
+      },
+      "own_bounds": [62, -83, 2242, -896],
+      "children": [
+        {
+          "path": "8-0",
+          "name": "側面線 奥",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 127,
+          "own_counts": {
+            "PathItem": 226,
+            "GroupItem": 42
+          },
+          "own_bounds": [62, -86.888, 2242, -1408],
+          "children": [],
+          "total_items": 127,
+          "total_bounds": [62, -86.888, 2242, -1408],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [60, -84.888, 2244, -1410],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 279,
+      "total_bounds": [62, -83, 2242, -1408],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [60, -81, 2244, -898],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "9",
+      "name": "PC梁",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 436,
+      "own_counts": {
+        "PathItem": 484,
+        "GroupItem": 12
+      },
+      "own_bounds": [64, -96, 2496, -1448],
+      "children": [],
+      "total_items": 436,
+      "total_bounds": [64, -96, 2496, -1448],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -94, 2498, -1450],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "10",
+      "name": "架線",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 46,
+      "own_counts": {
+        "PathItem": 148,
+        "GroupItem": 34
+      },
+      "own_bounds": [95.75, -119.75, 2464.25, -922.25],
+      "children": [],
+      "total_items": 46,
+      "total_bounds": [95.75, -119.75, 2464.25, -922.25],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [93.75, -117.75, 2466.25, -924.25],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "11",
+      "name": "柱状橋脚 手前",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 178,
+      "own_counts": {
+        "GroupItem": 704,
+        "PathItem": 1828
+      },
+      "own_bounds": [60, -130, 2500, -1474],
+      "children": [],
+      "total_items": 178,
+      "total_bounds": [60, -130, 2500, -1474],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [58, -128, 2502, -1476],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "12",
+      "name": "柱状橋脚",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 88,
+      "own_counts": {
+        "GroupItem": 344,
+        "PathItem": 968
+      },
+      "own_bounds": [60, -102, 2444, -1446],
+      "children": [],
+      "total_items": 88,
+      "total_bounds": [60, -102, 2444, -1446],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [58, -100, 2446, -1448],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "13",
+      "name": "上部",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 54,
+      "own_counts": {
+        "CompoundPathItem": 37,
+        "PathItem": 303,
+        "GroupItem": 38
+      },
+      "own_bounds": [64, -96, 2496, -1444],
+      "children": [],
+      "total_items": 54,
+      "total_bounds": [64, -96, 2496, -1444],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -94, 2498, -1446],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "14",
+      "name": "らーめん橋脚 手前",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 41,
+      "own_counts": {
+        "GroupItem": 157,
+        "PathItem": 350
+      },
+      "own_bounds": [66, -128, 2492, -1470],
+      "children": [],
+      "total_items": 41,
+      "total_bounds": [66, -128, 2492, -1470],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [64, -126, 2494, -1472],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "15",
+      "name": "らーめん橋脚",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 58,
+      "own_counts": {
+        "GroupItem": 274,
+        "PathItem": 650
+      },
+      "own_bounds": [66, -102, 2492, -1470],
+      "children": [],
+      "total_items": 58,
+      "total_bounds": [66, -102, 2492, -1470],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [64, -100, 2494, -1472],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

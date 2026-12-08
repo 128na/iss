@@ -1,0 +1,202 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/water.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2560, -1536]
+    }
+  ],
+  "totals": {
+    "layers": 6,
+    "pathItems": 320,
+    "groupItems": 79,
+    "compoundPathItems": 0,
+    "textFrames": 77,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "エフェクト",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "0-0",
+          "name": "暗のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 4,
+          "own_counts": {
+            "PathItem": 4
+          },
+          "own_bounds": [256, -256, 2048, -512],
+          "children": [],
+          "total_items": 4,
+          "total_bounds": [256, -256, 2048, -512],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [254, -254, 2050, -514],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-1",
+          "name": "明のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 4,
+          "own_counts": {
+            "PathItem": 4
+          },
+          "own_bounds": [0, -256, 2304, -512],
+          "children": [],
+          "total_items": 4,
+          "total_bounds": [0, -256, 2304, -512],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, -254, 2306, -514],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 8,
+      "total_bounds": [0, -256, 2304, -512]
+    },
+    {
+      "path": "1",
+      "name": "配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 55,
+        "PathItem": 177,
+        "TextFrame": 70
+      },
+      "own_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "水面",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 28,
+      "own_counts": {
+        "GroupItem": 8,
+        "PathItem": 28
+      },
+      "own_bounds": [48, -88, 2512, -936],
+      "children": [],
+      "total_items": 28,
+      "total_bounds": [48, -88, 2512, -936],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [46, -86, 2514, -938],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "水底",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 28,
+      "own_counts": {
+        "GroupItem": 8,
+        "PathItem": 28
+      },
+      "own_bounds": [48, -88, 2512, -936],
+      "children": [],
+      "total_items": 28,
+      "total_bounds": [48, -88, 2512, -936],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [46, -86, 2514, -938],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "レイヤー 50",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 71,
+      "own_counts": {
+        "PathItem": 78,
+        "GroupItem": 8,
+        "TextFrame": 7
+      },
+      "own_bounds": [16, -16, 468, -80],
+      "children": [],
+      "total_items": 71,
+      "total_bounds": [16, -16, 468, -80],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [14, -14, 470, -82],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "ダークモード",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 2560, -1536],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 2560, -1536],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 2562, -1538],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

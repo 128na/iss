@@ -1,0 +1,141 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_pole.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2048]
+    }
+  ],
+  "totals": {
+    "layers": 5,
+    "pathItems": 1933,
+    "groupItems": 482,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "接続線",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 22,
+      "own_counts": {
+        "GroupItem": 22,
+        "PathItem": 132
+      },
+      "own_bounds": [59.763, -150.921, 964.237, -1961.177],
+      "children": [],
+      "total_items": 22,
+      "total_bounds": [59.763, -150.921, 964.237, -1961.177],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [57.763, -148.921, 966.237, -1963.177],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "電柱",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 37,
+      "own_counts": {
+        "GroupItem": 433,
+        "PathItem": 1695
+      },
+      "own_bounds": [-133, -118, 968.5, -1986],
+      "children": [],
+      "total_items": 37,
+      "total_bounds": [-133, -118, 968.5, -1986],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-135, -116, 970.5, -1988],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "road",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 27,
+      "own_counts": {
+        "GroupItem": 27,
+        "PathItem": 104
+      },
+      "own_bounds": [66.5, -161.25, 965, -2014.75],
+      "children": [],
+      "total_items": 27,
+      "total_bounds": [66.5, -161.25, 965, -2014.75],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [64.5, -159.25, 967, -2016.75],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "grid",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0.333, -0.5, 1024.333, -2048.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0.333, -0.5, 1024.333, -2048.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1.667, 1.5, 1026.333, -2050.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "背景",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -2048],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -2048],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -2050],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-135, 2, 1026.333, -2050.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

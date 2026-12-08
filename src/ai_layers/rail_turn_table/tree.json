@@ -1,0 +1,810 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/rail_turn_table.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -1024]
+    }
+  ],
+  "totals": {
+    "layers": 7,
+    "pathItems": 876,
+    "groupItems": 87,
+    "compoundPathItems": 4,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "トラ 配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "0-0",
+          "name": "トラ 線路",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 3,
+          "own_counts": {
+            "GroupItem": 3,
+            "PathItem": 6
+          },
+          "own_bounds": [377, -128, 391, -256],
+          "children": [],
+          "total_items": 3,
+          "total_bounds": [377, -128, 391, -256],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [375, -126, 393, -258],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-1",
+          "name": "トラ 枕木",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 15
+          },
+          "own_bounds": [372, -135, 396, -249],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [372, -135, 396, -249],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [370, -133, 398, -251],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-2",
+          "name": "トラ 枠",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 3,
+          "own_counts": {
+            "PathItem": 3
+          },
+          "own_bounds": [320, -128, 448, -256],
+          "children": [],
+          "total_items": 3,
+          "total_bounds": [320, -128, 448, -256],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [318, -126, 450, -258],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-3",
+          "name": "トラ 台",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "PathItem": 1
+          },
+          "own_bounds": [364, -133, 404, -251],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [364, -133, 404, -251],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [362, -131, 406, -253],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-4",
+          "name": "トラ 下線路",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 3,
+          "own_counts": {
+            "GroupItem": 3,
+            "PathItem": 3
+          },
+          "own_bounds": [320, -136, 448, -247],
+          "children": [],
+          "total_items": 3,
+          "total_bounds": [320, -136, 448, -247],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [318, -134, 450, -249],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-5",
+          "name": "トラ 下構枕木",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 3,
+          "own_counts": {
+            "GroupItem": 3,
+            "PathItem": 48
+          },
+          "own_bounds": [323, -134, 445, -249],
+          "children": [],
+          "total_items": 3,
+          "total_bounds": [323, -134, 445, -249],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [321, -132, 447, -251],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 14,
+      "total_bounds": [320, -128, 448, -256]
+    },
+    {
+      "path": "1",
+      "name": "トラ 塗り",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "1-0",
+          "name": "トラ 線路のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 14,
+          "own_counts": {
+            "GroupItem": 14,
+            "PathItem": 28
+          },
+          "own_bounds": [348.5, -430.25, 675.5, -977.75],
+          "children": [],
+          "total_items": 14,
+          "total_bounds": [348.5, -430.25, 675.5, -977.75],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [346.5, -428.25, 677.5, -979.75],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-1",
+          "name": "トラ 枕木のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "GroupItem": 2,
+            "PathItem": 30
+          },
+          "own_bounds": [349.5, -430.75, 674.5, -465.25],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [349.5, -430.75, 674.5, -465.25],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [347.5, -428.75, 676.5, -467.25],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-2",
+          "name": "トラ 台のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 8,
+          "own_counts": {
+            "PathItem": 8
+          },
+          "own_bounds": [344.5, -428.25, 679.5, -470.75],
+          "children": [],
+          "total_items": 8,
+          "total_bounds": [344.5, -428.25, 679.5, -470.75],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [342.5, -426.25, 681.5, -472.75],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-3",
+          "name": "トラ 枠のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 30,
+          "own_counts": {
+            "PathItem": 58,
+            "GroupItem": 8
+          },
+          "own_bounds": [64, -416, 704, -992],
+          "children": [],
+          "total_items": 30,
+          "total_bounds": [64, -416, 704, -992],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, -414, 706, -994],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-4",
+          "name": "トラ 下線路のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 16,
+          "own_counts": {
+            "GroupItem": 20,
+            "PathItem": 20
+          },
+          "own_bounds": [68, -424, 702, -991],
+          "children": [],
+          "total_items": 16,
+          "total_bounds": [68, -424, 702, -991],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [66, -422, 704, -993],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-5",
+          "name": "トラ 下構枕木のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 16,
+          "own_counts": {
+            "GroupItem": 20,
+            "PathItem": 286
+          },
+          "own_bounds": [68.5, -424.25, 702, -991],
+          "children": [],
+          "total_items": 16,
+          "total_bounds": [68.5, -424.25, 702, -991],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [66.5, -422.25, 704, -993],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-6",
+          "name": "レイヤー 35",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 7,
+          "own_counts": {
+            "GroupItem": 3,
+            "PathItem": 10
+          },
+          "own_bounds": [66, -423, 704, -994],
+          "children": [],
+          "total_items": 7,
+          "total_bounds": [66, -423, 704, -994],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [64, -421, 706, -996],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 93,
+      "total_bounds": [64, -416, 704, -994]
+    },
+    {
+      "path": "2",
+      "name": "転車台 配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [64, -128, 192, -256],
+      "children": [
+        {
+          "path": "2-0",
+          "name": "転 線路",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 2
+          },
+          "own_bounds": [121, -128, 135, -256],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [121, -128, 135, -256],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [119, -126, 137, -258],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-1",
+          "name": "転 枕木",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 16
+          },
+          "own_bounds": [116, -131, 140, -253],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [116, -131, 140, -253],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [114, -129, 142, -255],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-2",
+          "name": "転 台",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "PathItem": 1
+          },
+          "own_bounds": [112, -128, 144, -256],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [112, -128, 144, -256],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [110, -126, 146, -258],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-3",
+          "name": "転 枠",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "PathItem": 2
+          },
+          "own_bounds": [64, -128, 192, -256],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [64, -128, 192, -256],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, -126, 194, -258],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-4",
+          "name": "転 下線路",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "CompoundPathItem": 1
+          },
+          "own_bounds": [70, -134, 186, -250],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [70, -134, 186, -250],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [68, -132, 188, -252],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-5",
+          "name": "転 下枕木",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 72,
+          "own_counts": {
+            "PathItem": 72
+          },
+          "own_bounds": [67, -131, 189, -253],
+          "children": [],
+          "total_items": 72,
+          "total_bounds": [67, -131, 189, -253],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [65, -129, 191, -255],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 79,
+      "total_bounds": [64, -128, 192, -256],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -126, 194, -258],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "転車台 塗り",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "3-0",
+          "name": "その他枠",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "GroupItem": 3,
+            "PathItem": 12,
+            "CompoundPathItem": 1
+          },
+          "own_bounds": [82.745, -418.933, 173.255, -470.626],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [82.745, -418.933, 173.255, -470.626],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [80.745, -416.933, 175.255, -472.626],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-1",
+          "name": "転 線路のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 2
+          },
+          "own_bounds": [93.369, -430.514, 162.631, -465.145],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [93.369, -430.514, 162.631, -465.145],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [91.369, -428.514, 164.631, -467.145],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-2",
+          "name": "転 枕木のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 16
+          },
+          "own_bounds": [92.641, -430.32, 163.359, -465.68],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [92.641, -430.32, 163.359, -465.68],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [90.641, -428.32, 165.359, -467.68],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-3",
+          "name": "転 台のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 4,
+          "own_counts": {
+            "PathItem": 4
+          },
+          "own_bounds": [89.963, -429.056, 166.037, -469.054],
+          "children": [],
+          "total_items": 4,
+          "total_bounds": [89.963, -429.056, 166.037, -469.054],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [87.963, -427.056, 168.037, -471.054],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-4",
+          "name": "転 下線路のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 1,
+            "CompoundPathItem": 1
+          },
+          "own_bounds": [83.853, -425.925, 172.147, -473.921],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [83.853, -425.925, 172.147, -473.921],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [81.853, -423.925, 174.147, -475.921],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-5",
+          "name": "転 下枕木のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 73
+          },
+          "own_bounds": [83.853, -425.925, 172.147, -474.965],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [83.853, -425.925, 172.147, -474.965],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [81.853, -423.925, 174.147, -476.965],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-6",
+          "name": "転 枠のコピー",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 5
+          },
+          "own_bounds": [83.853, -425.925, 172.147, -476],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [83.853, -425.925, 172.147, -476],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [81.853, -423.925, 174.147, -478],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 11,
+      "total_bounds": [82.745, -418.933, 173.255, -476]
+    },
+    {
+      "path": "4",
+      "name": "erase",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "CompoundPathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -1024],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -1024],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -1026],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "背景",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [64, -416.111, 191.222, -480],
+      "children": [
+        {
+          "path": "5-0",
+          "name": "茶バラスト",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 70,
+          "own_counts": {
+            "PathItem": 70
+          },
+          "own_bounds": [64, -416, 2496, -2016],
+          "children": [],
+          "total_items": 70,
+          "total_bounds": [64, -416, 2496, -2016],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, -414, 2498, -2018],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "5-1",
+          "name": "灰バラスト",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 70,
+          "own_counts": {
+            "PathItem": 70
+          },
+          "own_bounds": [64, -416, 2496, -2016],
+          "children": [],
+          "total_items": 70,
+          "total_bounds": [64, -416, 2496, -2016],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, -414, 2498, -2018],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 141,
+      "total_bounds": [64, -416, 2496, -2016],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -414.111, 193.222, -482],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "レイヤー 16",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "6-0",
+          "name": "grid",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "PathItem": 1
+          },
+          "own_bounds": [0, 0, 3072, -3072],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [0, 0, 3072, -3072],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 3074, -3074],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 1,
+      "total_bounds": [0, 0, 3072, -3072]
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2, 2, 3074, -3074],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

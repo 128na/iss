@@ -1,0 +1,1515 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/rail.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2560, -1536]
+    }
+  ],
+  "totals": {
+    "layers": 14,
+    "pathItems": 24747,
+    "groupItems": 5704,
+    "compoundPathItems": 16,
+    "textFrames": 77,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 55,
+        "PathItem": 177,
+        "TextFrame": 70
+      },
+      "own_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "レイヤー 50",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 71,
+      "own_counts": {
+        "PathItem": 78,
+        "GroupItem": 8,
+        "TextFrame": 7
+      },
+      "own_bounds": [16, -16, 468, -80],
+      "children": [],
+      "total_items": 71,
+      "total_bounds": [16, -16, 468, -80],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [14, -14, 470, -82],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "懸垂式",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "2-0",
+          "name": "懸垂式 橋脚 塗り 表面 前",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 514,
+          "own_counts": {
+            "GroupItem": 688,
+            "PathItem": 1715
+          },
+          "own_bounds": [56, -70, 2504, -1444],
+          "children": [],
+          "total_items": 514,
+          "total_bounds": [56, -70, 2504, -1444],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -68, 2506, -1446],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-1",
+          "name": "懸垂式 橋脚 塗り 表面 後",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 433,
+          "own_counts": {
+            "GroupItem": 576,
+            "PathItem": 1377
+          },
+          "own_bounds": [56, -64.732, 2504, -1412],
+          "children": [],
+          "total_items": 433,
+          "total_bounds": [56, -64.732, 2504, -1412],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -62.732, 2506, -1414],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-2",
+          "name": "橋脚 高架用 表面",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 132,
+          "own_counts": {
+            "GroupItem": 264,
+            "PathItem": 528
+          },
+          "own_bounds": [56, -92, 2504, -1476],
+          "children": [],
+          "total_items": 132,
+          "total_bounds": [56, -92, 2504, -1476],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -90, 2506, -1478],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-3",
+          "name": "懸垂式 軌道 塗り",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 236,
+          "own_counts": {
+            "GroupItem": 111,
+            "PathItem": 459
+          },
+          "own_bounds": [-192, -81, 2468, -1407],
+          "children": [],
+          "total_items": 236,
+          "total_bounds": [-192, -81, 2468, -1407],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-194, -79, 2470, -1409],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-4",
+          "name": "懸垂式 車止 表面",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 5,
+          "own_counts": {
+            "GroupItem": 5,
+            "PathItem": 13
+          },
+          "own_bounds": [-52, -119, 1895, -329],
+          "children": [],
+          "total_items": 5,
+          "total_bounds": [-52, -119, 1895, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -117, 1897, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-5",
+          "name": "懸垂式 車止 背面",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 5,
+          "own_counts": {
+            "GroupItem": 5,
+            "PathItem": 17
+          },
+          "own_bounds": [-52, -91, 2150, -329],
+          "children": [],
+          "total_items": 5,
+          "total_bounds": [-52, -91, 2150, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -89, 2152, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-6",
+          "name": "懸垂式 橋脚 塗り 背面 前",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 661,
+          "own_counts": {
+            "GroupItem": 967,
+            "PathItem": 2297
+          },
+          "own_bounds": [56, -70, 2504, -1444],
+          "children": [],
+          "total_items": 661,
+          "total_bounds": [56, -70, 2504, -1444],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -68, 2506, -1446],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-7",
+          "name": "懸垂式 橋脚 塗り 背面 後",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 598,
+          "own_counts": {
+            "GroupItem": 909,
+            "PathItem": 2333
+          },
+          "own_bounds": [56, -60, 2504, -1412],
+          "children": [],
+          "total_items": 598,
+          "total_bounds": [56, -60, 2504, -1412],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -58, 2506, -1414],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-8",
+          "name": "橋脚 高架用 背面 前",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 76,
+          "own_counts": {
+            "GroupItem": 152,
+            "PathItem": 304
+          },
+          "own_bounds": [120, -124, 2504, -1476],
+          "children": [],
+          "total_items": 76,
+          "total_bounds": [120, -124, 2504, -1476],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [118, -122, 2506, -1478],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-9",
+          "name": "橋脚 高架用 背面 後",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 77,
+          "own_counts": {
+            "GroupItem": 154,
+            "PathItem": 308
+          },
+          "own_bounds": [56, -92, 2504, -1444],
+          "children": [],
+          "total_items": 77,
+          "total_bounds": [56, -92, 2504, -1444],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [54, -90, 2506, -1446],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 2737,
+      "total_bounds": [-192, -60, 2504, -1476]
+    },
+    {
+      "path": "3",
+      "name": "跨座式",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "3-0",
+          "name": "跨座式 車止",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 9,
+          "own_counts": {
+            "GroupItem": 9,
+            "PathItem": 27
+          },
+          "own_bounds": [-52, -94, 2150, -329],
+          "children": [],
+          "total_items": 9,
+          "total_bounds": [-52, -94, 2150, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -92, 2152, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-1",
+          "name": "跨座式 軌道 塗り",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 295,
+          "own_counts": {
+            "PathItem": 603,
+            "GroupItem": 92
+          },
+          "own_bounds": [92, -104, 2468, -1426],
+          "children": [],
+          "total_items": 295,
+          "total_bounds": [92, -104, 2468, -1426],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [90, -102, 2470, -1428],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-2",
+          "name": "懸垂式 橋脚 ワイヤ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 29,
+          "own_counts": {
+            "GroupItem": 10,
+            "PathItem": 51
+          },
+          "own_bounds": [18, -326, 188, -452],
+          "children": [],
+          "total_items": 29,
+          "total_bounds": [18, -326, 188, -452],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [16, -324, 190, -454],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-3",
+          "name": "懸垂式 軌道 ワイヤ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 10,
+          "own_counts": {
+            "PathItem": 10
+          },
+          "own_bounds": [-30.05, -306, 228, -415],
+          "children": [],
+          "total_items": 10,
+          "total_bounds": [-30.05, -306, 228, -415],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-32.05, -304, 230, -417],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-4",
+          "name": "跨座式 軌道 ワイヤ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 8,
+          "own_counts": {
+            "PathItem": 10,
+            "GroupItem": 1
+          },
+          "own_bounds": [92, -360, 162, -402],
+          "children": [],
+          "total_items": 8,
+          "total_bounds": [92, -360, 162, -402],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [90, -358, 164, -404],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-5",
+          "name": "跨座式 橋脚 ワイヤ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 20,
+          "own_counts": {
+            "PathItem": 36,
+            "GroupItem": 7
+          },
+          "own_bounds": [-62.5, -356, 166, -452],
+          "children": [],
+          "total_items": 20,
+          "total_bounds": [-62.5, -356, 166, -452],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-64.5, -354, 168, -454],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 371,
+      "total_bounds": [-62.5, -94, 2468, -1426]
+    },
+    {
+      "path": "4",
+      "name": "marine",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "4-0",
+          "name": "tube layout",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 11,
+          "own_counts": {
+            "GroupItem": 9,
+            "PathItem": 78
+          },
+          "own_bounds": [-34.78, -224, 1216, -1472],
+          "children": [],
+          "total_items": 11,
+          "total_bounds": [-34.78, -224, 1216, -1472],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-36.78, -222, 1218, -1474],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "4-1",
+          "name": "tube 塗り 前",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 280,
+          "own_counts": {
+            "PathItem": 289,
+            "GroupItem": 9
+          },
+          "own_bounds": [80, -84.108, 2480, -1431.891],
+          "children": [],
+          "total_items": 280,
+          "total_bounds": [80, -84.108, 2480, -1431.891],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [78, -82.108, 2482, -1433.891],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "4-2",
+          "name": "marine車止 前",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 5,
+          "own_counts": {
+            "GroupItem": 5,
+            "PathItem": 13
+          },
+          "own_bounds": [-52, -124, 1895, -329],
+          "children": [],
+          "total_items": 5,
+          "total_bounds": [-52, -124, 1895, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -122, 1897, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "4-3",
+          "name": "marine車止",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 9,
+          "own_counts": {
+            "GroupItem": 9,
+            "PathItem": 27
+          },
+          "own_bounds": [-52, -96, 2150, -329],
+          "children": [],
+          "total_items": 9,
+          "total_bounds": [-52, -96, 2150, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -94, 2152, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "4-4",
+          "name": "marine軌道",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 348,
+          "own_counts": {
+            "GroupItem": 92,
+            "PathItem": 767
+          },
+          "own_bounds": [88, -105, 2472, -1428],
+          "children": [],
+          "total_items": 348,
+          "total_bounds": [88, -105, 2472, -1428],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [86, -103, 2474, -1430],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "4-5",
+          "name": "tube 塗り 奥",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 320,
+          "own_counts": {
+            "PathItem": 317,
+            "CompoundPathItem": 3
+          },
+          "own_bounds": [80, -84.881, 2480, -1431.892],
+          "children": [],
+          "total_items": 320,
+          "total_bounds": [80, -84.881, 2480, -1431.892],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [78, -82.881, 2482, -1433.892],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 973,
+      "total_bounds": [-52, -84.108, 2480, -1472]
+    },
+    {
+      "path": "5",
+      "name": "transrapid",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "5-0",
+          "name": "マグレブ車止",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 9,
+          "own_counts": {
+            "GroupItem": 9,
+            "PathItem": 27
+          },
+          "own_bounds": [-52, -96, 2150, -329],
+          "children": [],
+          "total_items": 9,
+          "total_bounds": [-52, -96, 2150, -329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -94, 2152, -331],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "5-1",
+          "name": "マグレブ軌道",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 411,
+          "own_counts": {
+            "PathItem": 589,
+            "GroupItem": 15
+          },
+          "own_bounds": [92, -104.75, 2468.25, -1425.5],
+          "children": [],
+          "total_items": 411,
+          "total_bounds": [92, -104.75, 2468.25, -1425.5],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [90, -102.75, 2470.25, -1427.5],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 420,
+      "total_bounds": [-52, -96, 2468.25, -1425.5]
+    },
+    {
+      "path": "6",
+      "name": "橋脚 塗り 前",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 723,
+      "own_counts": {
+        "GroupItem": 99,
+        "PathItem": 1004
+      },
+      "own_bounds": [-224.5, -100, 2504, -1476],
+      "children": [],
+      "total_items": 723,
+      "total_bounds": [-224.5, -100, 2504, -1476],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-226.5, -98, 2506, -1478],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "橋脚 塗り 後",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 731,
+      "own_counts": {
+        "PathItem": 1009,
+        "GroupItem": 98
+      },
+      "own_bounds": [-224.5, -92, 2504, -1444],
+      "children": [],
+      "total_items": 731,
+      "total_bounds": [-224.5, -92, 2504, -1444],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-226.5, -90, 2506, -1446],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "8",
+      "name": "リニア",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "8-0",
+          "name": "リ ガイド前",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 46,
+          "own_counts": {
+            "PathItem": 82,
+            "GroupItem": 36
+          },
+          "own_bounds": [84, -109, 2476, -1430],
+          "children": [
+            {
+              "path": "8-0-0",
+              "name": "レイヤー 61",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 60,
+              "own_counts": {
+                "GroupItem": 60,
+                "PathItem": 172
+              },
+              "own_bounds": [84, -108.776, 2200.112, -1430],
+              "children": [],
+              "total_items": 60,
+              "total_bounds": [84, -108.776, 2200.112, -1430],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [82, -106.776, 2202.112, -1432],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 106,
+          "total_bounds": [84, -108.776, 2476, -1430],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [82, -107, 2478, -1432],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "8-1",
+          "name": "リ ガイド後",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 161,
+          "own_counts": {
+            "GroupItem": 19,
+            "PathItem": 149,
+            "PluginItem": 34
+          },
+          "own_bounds": [84, -90.497, 2476, -1421],
+          "children": [
+            {
+              "path": "8-1-0",
+              "name": "レイヤー 62",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 92,
+              "own_counts": {
+                "PathItem": 128,
+                "GroupItem": 38
+              },
+              "own_bounds": [83.888, -98.776, 2220.112, -1415],
+              "children": [],
+              "total_items": 92,
+              "total_bounds": [83.888, -98.776, 2220.112, -1415],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [81.888, -96.776, 2222.112, -1417],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 253,
+          "total_bounds": [83.888, -90.497, 2476, -1421],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [82, -88.497, 2478, -1423],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "8-2",
+          "name": "リ 軌後",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 426,
+          "own_counts": {
+            "GroupItem": 53,
+            "PathItem": 691
+          },
+          "own_bounds": [60, -94, 2500, -1442],
+          "children": [],
+          "total_items": 426,
+          "total_bounds": [60, -94, 2500, -1442],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [58, -92, 2502, -1444],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 785,
+      "total_bounds": [60, -90.497, 2500, -1442]
+    },
+    {
+      "path": "9",
+      "name": "鉄道",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "9-0",
+          "name": "配置調整",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 0,
+          "own_counts": {},
+          "own_bounds": null,
+          "children": [
+            {
+              "path": "9-0-0",
+              "name": "配置ベース",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 16,
+              "own_counts": {
+                "PathItem": 16
+              },
+              "own_bounds": [63.929, -127.929, 192.071, -256.071],
+              "children": [],
+              "total_items": 16,
+              "total_bounds": [63.929, -127.929, 192.071, -256.071],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [61.929, -125.929, 194.071, -258.071],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "9-0-1",
+              "name": "ナロー配置",
+              "visible": false,
+              "locked": false,
+              "printable": true,
+              "own_items": 30,
+              "own_counts": {
+                "GroupItem": 29,
+                "PathItem": 59
+              },
+              "own_bounds": [64, -128, 2496, -512],
+              "children": [],
+              "total_items": 30,
+              "total_bounds": [64, -128, 2496, -512],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [62, -126, 2498, -514],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "9-0-2",
+              "name": "標準軌配置",
+              "visible": false,
+              "locked": false,
+              "printable": true,
+              "own_items": 30,
+              "own_counts": {
+                "GroupItem": 29,
+                "PathItem": 59
+              },
+              "own_bounds": [64, -128, 2496, -512],
+              "children": [],
+              "total_items": 30,
+              "total_bounds": [64, -128, 2496, -512],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [62, -126, 2498, -514],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "9-0-3",
+              "name": "レイヤー 65",
+              "visible": false,
+              "locked": false,
+              "printable": true,
+              "own_items": 2,
+              "own_counts": {
+                "PathItem": 11,
+                "GroupItem": 1
+              },
+              "own_bounds": [1856, -128, 1984, -256],
+              "children": [],
+              "total_items": 2,
+              "total_bounds": [1856, -128, 1984, -256],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [1854, -126, 1986, -258],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "9-0-4",
+              "name": "枕木配置",
+              "visible": false,
+              "locked": false,
+              "printable": true,
+              "own_items": 72,
+              "own_counts": {
+                "PathItem": 224,
+                "GroupItem": 9
+              },
+              "own_bounds": [1344, -128, 2496, -512],
+              "children": [],
+              "total_items": 72,
+              "total_bounds": [1344, -128, 2496, -512],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [1342, -126, 2498, -514],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 150,
+          "total_bounds": [63.929, -127.929, 2496, -512]
+        },
+        {
+          "path": "9-1",
+          "name": "車止め",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 14,
+          "own_counts": {
+            "GroupItem": 14,
+            "PathItem": 49,
+            "CompoundPathItem": 1
+          },
+          "own_bounds": [-52, -112, 2178, -326],
+          "children": [],
+          "total_items": 14,
+          "total_bounds": [-52, -112, 2178, -326],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-54, -110, 2180, -328],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-2",
+          "name": "narrow",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 126,
+          "own_counts": {
+            "PathItem": 244,
+            "GroupItem": 118
+          },
+          "own_bounds": [89.5, -110.75, 2466.5, -1425.25],
+          "children": [
+            {
+              "path": "9-2-0",
+              "name": "n 補完",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 108,
+              "own_counts": {
+                "GroupItem": 108,
+                "PathItem": 216
+              },
+              "own_bounds": [61.5, -94.75, 2498.5, -1441.25],
+              "children": [],
+              "total_items": 108,
+              "total_bounds": [61.5, -94.75, 2498.5, -1441.25],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [59.5, -92.75, 2500.5, -1443.25],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 234,
+          "total_bounds": [61.5, -94.75, 2498.5, -1441.25],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [87.5, -108.75, 2468.5, -1427.25],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-3",
+          "name": "narrow 木マクラギ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 80,
+          "own_counts": {
+            "GroupItem": 56,
+            "PathItem": 1096
+          },
+          "own_bounds": [89.515, -109.75, 2468.5, -1427.243],
+          "children": [],
+          "total_items": 80,
+          "total_bounds": [89.515, -109.75, 2468.5, -1427.243],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [87.515, -107.75, 2470.5, -1429.243],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-4",
+          "name": "standard",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 127,
+          "own_counts": {
+            "PathItem": 245,
+            "GroupItem": 118
+          },
+          "own_bounds": [90.5, -64, 2469.5, -1425.75],
+          "children": [
+            {
+              "path": "9-4-0",
+              "name": "補完",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 96,
+              "own_counts": {
+                "GroupItem": 96,
+                "PathItem": 192
+              },
+              "own_bounds": [56.5, -604.25, 2503.5, -1443.75],
+              "children": [],
+              "total_items": 96,
+              "total_bounds": [56.5, -604.25, 2503.5, -1443.75],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [54.5, -602.25, 2505.5, -1445.75],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 223,
+          "total_bounds": [56.5, -64, 2503.5, -1443.75],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [88.5, -62, 2471.5, -1427.75],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-5",
+          "name": "締結具",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 36,
+          "own_counts": {
+            "GroupItem": 36,
+            "PathItem": 252
+          },
+          "own_bounds": [92, -111.158, 2208.671, -659],
+          "children": [
+            {
+              "path": "9-5-0",
+              "name": "補完のコピー",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 0,
+              "own_counts": {},
+              "own_bounds": null,
+              "children": [],
+              "total_items": 0,
+              "total_bounds": null
+            }
+          ],
+          "total_items": 36,
+          "total_bounds": [92, -111.158, 2208.671, -659],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [90, -109.158, 2210.671, -661],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-6",
+          "name": "さび",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 216,
+          "own_counts": {
+            "PathItem": 216
+          },
+          "own_bounds": [90.1, -108.658, 2469.671, -1428.342],
+          "children": [],
+          "total_items": 216,
+          "total_bounds": [90.1, -108.658, 2469.671, -1428.342],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [88.1, -106.658, 2471.671, -1430.342],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-7",
+          "name": "転轍機",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 64,
+          "own_counts": {
+            "PathItem": 365,
+            "GroupItem": 112
+          },
+          "own_bounds": [81.5, -576, 2478.5, -1425.5],
+          "children": [],
+          "total_items": 64,
+          "total_bounds": [81.5, -576, 2478.5, -1425.5],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [79.5, -574, 2480.5, -1427.5],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-8",
+          "name": "コンクリマクラギ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 80,
+          "own_counts": {
+            "GroupItem": 56,
+            "PathItem": 1096
+          },
+          "own_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "children": [],
+          "total_items": 80,
+          "total_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [85.515, -106.75, 2472.5, -1430.243],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-9",
+          "name": "合成樹脂マクラギ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 80,
+          "own_counts": {
+            "GroupItem": 56,
+            "PathItem": 1096
+          },
+          "own_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "children": [],
+          "total_items": 80,
+          "total_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [85.515, -106.75, 2472.5, -1430.243],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-10",
+          "name": "木マクラギ",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 80,
+          "own_counts": {
+            "GroupItem": 56,
+            "PathItem": 1096
+          },
+          "own_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "children": [],
+          "total_items": 80,
+          "total_bounds": [87.515, -108.75, 2470.5, -1428.243],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [85.515, -106.75, 2472.5, -1430.243],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-11",
+          "name": "スラブ",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 88,
+          "own_counts": {
+            "PathItem": 123,
+            "GroupItem": 55
+          },
+          "own_bounds": [86, -108, 2218, -662],
+          "children": [],
+          "total_items": 88,
+          "total_bounds": [86, -108, 2218, -662],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [84, -106, 2220, -664],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-12",
+          "name": "フローティングラダー",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 53,
+          "own_counts": {
+            "PathItem": 225,
+            "GroupItem": 60
+          },
+          "own_bounds": [86, -108, 2218, -662],
+          "children": [],
+          "total_items": 53,
+          "total_bounds": [86, -108, 2218, -662],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [84, -106, 2220, -664],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "9-13",
+          "name": "分岐のみ合成樹脂マクラギ",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 62,
+          "own_counts": {
+            "GroupItem": 38,
+            "PathItem": 844
+          },
+          "own_bounds": [89.5, -108.75, 2470.5, -1428.243],
+          "children": [],
+          "total_items": 62,
+          "total_bounds": [89.5, -108.75, 2470.5, -1428.243],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [87.5, -106.75, 2472.5, -1430.243],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 1460,
+      "total_bounds": [-52, -64, 2503.5, -1443.75]
+    },
+    {
+      "path": "10",
+      "name": "shield",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 79,
+      "own_counts": {
+        "GroupItem": 90,
+        "PathItem": 1264
+      },
+      "own_bounds": [-239.046, -85, 2223.996, -1418.264],
+      "children": [],
+      "total_items": 79,
+      "total_bounds": [-239.046, -85, 2223.996, -1418.264],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-241.046, -83, 2225.996, -1420.264],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "11",
+      "name": "shield 地面",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 41,
+      "own_counts": {
+        "PathItem": 29,
+        "CompoundPathItem": 12
+      },
+      "own_bounds": [83.505, -105.755, 2220.486, -1430.245],
+      "children": [],
+      "total_items": 41,
+      "total_bounds": [83.505, -105.755, 2220.486, -1430.245],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [81.505, -103.755, 2222.486, -1432.245],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "12",
+      "name": "ダークモード",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 2560, -1536],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 2560, -1536],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 2562, -1538],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "13",
+      "name": "べスタイル",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "13-0",
+          "name": "リニアベース",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 9
+          },
+          "own_bounds": [0, 0, 2560, -1536],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [0, 0, 2560, -1536],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 2562, -1538],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "13-1",
+          "name": "グレーバラスト",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 9
+          },
+          "own_bounds": [0, 0, 2560, -1536],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [0, 0, 2560, -1536],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 2562, -1538],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "13-2",
+          "name": "茶バラスト",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 2,
+          "own_counts": {
+            "GroupItem": 1,
+            "PathItem": 9
+          },
+          "own_bounds": [0, 0, 2560, -1536],
+          "children": [],
+          "total_items": 2,
+          "total_bounds": [0, 0, 2560, -1536],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 2562, -1538],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 6,
+      "total_bounds": [0, 0, 2560, -1536]
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-241.046, 2.5, 2562.5, -1538.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

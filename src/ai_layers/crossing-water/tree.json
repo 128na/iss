@@ -1,0 +1,287 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/crossing-water.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 4,
+    "pathItems": 777,
+    "groupItems": 146,
+    "compoundPathItems": 0,
+    "textFrames": 8,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "前",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "0-0",
+          "name": "鉄道 前",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 16,
+          "own_counts": {
+            "PathItem": 32,
+            "GroupItem": 12
+          },
+          "own_bounds": [648, -366, 888, -664],
+          "children": [
+            {
+              "path": "0-0-0",
+              "name": "線路のコピー",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 4,
+              "own_counts": {
+                "GroupItem": 4,
+                "PathItem": 8
+              },
+              "own_bounds": [665, -372.5, 871, -657.25],
+              "children": [],
+              "total_items": 4,
+              "total_bounds": [665, -372.5, 871, -657.25],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [663, -370.5, 873, -659.25],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "0-0-1",
+              "name": "枕木のコピー",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 6,
+              "own_counts": {
+                "GroupItem": 4,
+                "PathItem": 32
+              },
+              "own_bounds": [660, -370, 876, -658.75],
+              "children": [],
+              "total_items": 6,
+              "total_bounds": [660, -370, 876, -658.75],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [658, -368, 878, -660.75],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 26,
+          "total_bounds": [648, -366, 888, -664],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [646, -364, 890, -666],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-1",
+          "name": "道路 前",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 23,
+          "own_counts": {
+            "GroupItem": 14,
+            "PathItem": 71
+          },
+          "own_bounds": [-254.333, -71, 900, -215],
+          "children": [],
+          "total_items": 23,
+          "total_bounds": [-254.333, -71, 900, -215],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-256.333, -69, 902, -217],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 49,
+      "total_bounds": [-254.333, -71, 900, -664]
+    },
+    {
+      "path": "1",
+      "name": "奥",
+      "visible": false,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "1-0",
+          "name": "鉄道 奥",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 64,
+          "own_counts": {
+            "GroupItem": 60,
+            "PathItem": 212
+          },
+          "own_bounds": [80, -340, 944, -664],
+          "children": [
+            {
+              "path": "1-0-0",
+              "name": "線路",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 4,
+              "own_counts": {
+                "GroupItem": 4,
+                "PathItem": 8
+              },
+              "own_bounds": [92.5, -366.25, 419.5, -657.25],
+              "children": [],
+              "total_items": 4,
+              "total_bounds": [92.5, -366.25, 419.5, -657.25],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [90.5, -364.25, 421.5, -659.25],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            },
+            {
+              "path": "1-0-1",
+              "name": "枕木",
+              "visible": true,
+              "locked": false,
+              "printable": true,
+              "own_items": 4,
+              "own_counts": {
+                "GroupItem": 4,
+                "PathItem": 64
+              },
+              "own_bounds": [89.5, -364.75, 422.5, -658.75],
+              "children": [],
+              "total_items": 4,
+              "total_bounds": [89.5, -364.75, 422.5, -658.75],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [87.5, -362.75, 424.5, -660.75],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 72,
+          "total_bounds": [80, -340, 944, -664],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [78, -338, 946, -666],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "1-1",
+          "name": "道路 奥",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 48,
+          "own_counts": {
+            "GroupItem": 44,
+            "PathItem": 198
+          },
+          "own_bounds": [68, 84.5, 956, -158],
+          "children": [],
+          "total_items": 48,
+          "total_bounds": [68, 84.5, 956, -158],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [66, 86.5, 958, -160],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 120,
+      "total_bounds": [68, 84.5, 956, -664]
+    },
+    {
+      "path": "2",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "TextFrame": 8,
+        "PathItem": 56
+      },
+      "own_bounds": [-0.5, 0.5, 1024.5, -1024.5],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [-0.5, 0.5, 1024.5, -1024.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 1026.5, -1026.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "運河確認用",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 96,
+      "own_counts": {
+        "PathItem": 96
+      },
+      "own_bounds": [28, -78, 996, -957],
+      "children": [],
+      "total_items": 96,
+      "total_bounds": [28, -78, 996, -957],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [26, -76, 998, -959],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-256.333, 86.5, 1026.5, -1026.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

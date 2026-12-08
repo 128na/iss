@@ -1,0 +1,234 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/water_canal.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2560, -1536]
+    }
+  ],
+  "totals": {
+    "layers": 9,
+    "pathItems": 1338,
+    "groupItems": 153,
+    "compoundPathItems": 1,
+    "textFrames": 77,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 55,
+        "PathItem": 177,
+        "TextFrame": 70
+      },
+      "own_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [-0.5, 0.5, 2560.5, -1536.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "監視塔",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "GroupItem": 36,
+        "PathItem": 152
+      },
+      "own_bounds": [1369.5, -313, 2213.5, -345],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [1369.5, -313, 2213.5, -345],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [1367.5, -311, 2215.5, -347],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "側壁 手前",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 129,
+      "own_counts": {
+        "PathItem": 161,
+        "GroupItem": 21,
+        "CompoundPathItem": 1
+      },
+      "own_bounds": [0, -78, 2532, -946],
+      "children": [],
+      "total_items": 129,
+      "total_bounds": [0, -78, 2532, -946],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -76, 2534, -948],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "陰影",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 6,
+      "own_counts": {
+        "PathItem": 6
+      },
+      "own_bounds": [1409, -103.5, 2487, -139],
+      "children": [],
+      "total_items": 6,
+      "total_bounds": [1409, -103.5, 2487, -139],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [1407, -101.5, 2489, -141],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "水面",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 32,
+      "own_counts": {
+        "PathItem": 32
+      },
+      "own_bounds": [39, -94, 2521, -951],
+      "children": [],
+      "total_items": 32,
+      "total_bounds": [39, -94, 2521, -951],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [37, -92, 2523, -953],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "継ぎ目",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 384,
+      "own_counts": {
+        "PathItem": 384
+      },
+      "own_bounds": [35.879, -89.97, 2503.056, -957.112],
+      "children": [],
+      "total_items": 384,
+      "total_bounds": [35.879, -89.97, 2503.056, -957.112],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [33.879, -87.97, 2505.056, -959.112],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "側壁",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 236,
+      "own_counts": {
+        "PathItem": 345,
+        "GroupItem": 33
+      },
+      "own_bounds": [36, -82, 2524, -957],
+      "children": [],
+      "total_items": 236,
+      "total_bounds": [36, -82, 2524, -957],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [34, -80, 2526, -959],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "レイヤー 50",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 71,
+      "own_counts": {
+        "PathItem": 78,
+        "GroupItem": 8,
+        "TextFrame": 7
+      },
+      "own_bounds": [16, -16, 468, -80],
+      "children": [],
+      "total_items": 71,
+      "total_bounds": [16, -16, 468, -80],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [14, -14, 470, -82],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "8",
+      "name": "ダークモード",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 2560, -1536],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 2560, -1536],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 2562, -1538],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.5, 2.5, 2562.5, -1538.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

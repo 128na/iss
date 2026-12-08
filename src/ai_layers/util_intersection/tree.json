@@ -1,0 +1,166 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_intersection.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2304]
+    }
+  ],
+  "totals": {
+    "layers": 6,
+    "pathItems": 7184,
+    "groupItems": 1320,
+    "compoundPathItems": 708,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "レイヤー 4",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PathItem": 64
+      },
+      "own_bounds": [-1248, 624, -224, -400],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [-1248, 624, -224, -400],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1250, 626, -222, -402],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "塗り",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 82,
+      "own_counts": {
+        "GroupItem": 1160,
+        "PathItem": 5085,
+        "CompoundPathItem": 632
+      },
+      "own_bounds": [-1008, 2176, 2048.28, -2528.14],
+      "children": [],
+      "total_items": 82,
+      "total_bounds": [-1008, 2176, 2048.28, -2528.14],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1010, 2178, 2050.28, -2530.14],
+        "png_scale_percent": 86.998,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "レイヤー 6",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "GroupItem": 96,
+        "PathItem": 470,
+        "CompoundPathItem": 54
+      },
+      "own_bounds": [-1056.125, 544, 192, -2048.125],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [-1056.125, 544, 192, -2048.125],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1058.125, 546, 194, -2050.125],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "wire",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 5,
+      "own_counts": {
+        "GroupItem": 64,
+        "PathItem": 343,
+        "CompoundPathItem": 22
+      },
+      "own_bounds": [-1056, 576, 1024.125, -1472.125],
+      "children": [],
+      "total_items": 5,
+      "total_bounds": [-1056, 576, 1024.125, -1472.125],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1058, 578, 1026.125, -1474.125],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "レイヤー 5",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -2304],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -2304],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -2306],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -2304],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -2304],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -2306],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-1250, 2178, 2050.28, -2530.14],
+    "png_scale_percent": 86.998,
+    "png": true
+  },
+  "errors": []
+}

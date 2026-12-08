@@ -1,0 +1,167 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/icon_bridge.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 4096, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 6,
+    "pathItems": 971,
+    "groupItems": 160,
+    "compoundPathItems": 6,
+    "textFrames": 33,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "文字",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 12,
+      "own_counts": {
+        "TextFrame": 12
+      },
+      "own_bounds": [2052, -1.44, 3600, -528.488],
+      "children": [],
+      "total_items": 12,
+      "total_bounds": [2052, -1.44, 3600, -528.488],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [2050, 0.56, 3602, -530.488],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "線路",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 24,
+      "own_counts": {
+        "GroupItem": 24,
+        "PathItem": 48
+      },
+      "own_bounds": [2057, 4, 3986.25, -648.125],
+      "children": [],
+      "total_items": 24,
+      "total_bounds": [2057, 4, 3986.25, -648.125],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [2055, 6, 3988.25, -650.125],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "枕木",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 264,
+      "own_counts": {
+        "PathItem": 384,
+        "GroupItem": 8
+      },
+      "own_bounds": [2054.75, 5.5, 3987.75, -648.875],
+      "children": [],
+      "total_items": 264,
+      "total_bounds": [2054.75, 5.5, 3987.75, -648.875],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [2052.75, 7.5, 3989.75, -650.875],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "コンテンツ",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 90,
+      "own_counts": {
+        "PathItem": 174,
+        "GroupItem": 48,
+        "CompoundPathItem": 6
+      },
+      "own_bounds": [-32, 9.5, 4000, -660],
+      "children": [],
+      "total_items": 90,
+      "total_bounds": [-32, 9.5, 4000, -660],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-34, 11.5, 4002, -662],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "アイコン下地",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 34,
+      "own_counts": {
+        "PathItem": 33,
+        "TextFrame": 1
+      },
+      "own_bounds": [-164, 0, 3616, -544],
+      "children": [],
+      "total_items": 34,
+      "total_bounds": [-164, 0, 3616, -544],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-166, 2, 3618, -546],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "アイコン配置標準",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 100,
+      "own_counts": {
+        "TextFrame": 20,
+        "GroupItem": 80,
+        "PathItem": 320
+      },
+      "own_bounds": [0, 0, 4096, -2560],
+      "children": [],
+      "total_items": 100,
+      "total_bounds": [0, 0, 4096, -2560],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 4098, -2562],
+        "png_scale_percent": 99.902,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-166, 11.5, 4098, -2562],
+    "png_scale_percent": 96.06,
+    "png": true
+  },
+  "errors": []
+}

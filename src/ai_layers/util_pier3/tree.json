@@ -1,0 +1,210 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_pier3.ai",
+  "artboards": [
+    {
+      "name": "アートボード 128",
+      "rect": [0, 768, 1024, -1280]
+    }
+  ],
+  "totals": {
+    "layers": 5,
+    "pathItems": 370,
+    "groupItems": 102,
+    "compoundPathItems": 0,
+    "textFrames": 30,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "wire",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [-0.625, 768.125, 1023.625, -1280.125],
+      "children": [
+        {
+          "path": "0-0",
+          "name": "No.",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 28,
+          "own_counts": {
+            "TextFrame": 28
+          },
+          "own_bounds": [80.481, 676.36, 943.52, -979.408],
+          "children": [],
+          "total_items": 28,
+          "total_bounds": [80.481, 676.36, 943.52, -979.408],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [78.481, 678.36, 945.52, -981.408],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "0-1",
+          "name": "grid",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 9,
+          "own_counts": {
+            "PathItem": 9
+          },
+          "own_bounds": [0, 768, 1024, -1024],
+          "children": [],
+          "total_items": 9,
+          "total_bounds": [0, 768, 1024, -1024],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 770, 1026, -1026],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 38,
+      "total_bounds": [-0.625, 768.125, 1024, -1280.125],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.625, 770.125, 1025.625, -1282.125],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "wall",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 51,
+      "own_counts": {
+        "GroupItem": 51,
+        "PathItem": 197
+      },
+      "own_bounds": [64, 143.5, 960, -1216],
+      "children": [],
+      "total_items": 51,
+      "total_bounds": [64, 143.5, 960, -1216],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 145.5, 962, -1218],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "main",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "PluginItem": 4
+      },
+      "own_bounds": [64.125, 127.969, 959.937, 64.031],
+      "children": [
+        {
+          "path": "2-0",
+          "name": "rg 1200",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 24,
+          "own_counts": {
+            "PluginItem": 22,
+            "TextFrame": 2
+          },
+          "own_bounds": [63.342, 764.56, 960, -1216.329],
+          "children": [],
+          "total_items": 24,
+          "total_bounds": [63.342, 764.56, 960, -1216.329],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [61.342, 766.56, 962, -1218.329],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 28,
+      "total_bounds": [63.342, 764.56, 960, -1216.329],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62.125, 129.969, 961.937, 62.031],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "ベース 高架",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 35,
+      "own_counts": {
+        "GroupItem": 26,
+        "PathItem": 83
+      },
+      "own_bounds": [64, 759.5, 960, -1248],
+      "children": [],
+      "total_items": 35,
+      "total_bounds": [64, 759.5, 960, -1248],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 761.5, 962, -1250],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "ベース",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 34,
+      "own_counts": {
+        "PathItem": 80,
+        "GroupItem": 25
+      },
+      "own_bounds": [64, 384, 960, -1248],
+      "children": [],
+      "total_items": 34,
+      "total_bounds": [64, 384, 960, -1248],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 386, 962, -1250],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.625, 770.125, 1026, -1282.125],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

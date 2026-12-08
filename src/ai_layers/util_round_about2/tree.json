@@ -1,0 +1,267 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_round_about2.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2048]
+    }
+  ],
+  "totals": {
+    "layers": 3,
+    "pathItems": 6815,
+    "groupItems": 881,
+    "compoundPathItems": 546,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "アドオン用",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -2048],
+      "children": [
+        {
+          "path": "0-0",
+          "name": "レイヤー 15",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 26,
+          "own_counts": {
+            "GroupItem": 849,
+            "PathItem": 3882,
+            "CompoundPathItem": 525
+          },
+          "own_bounds": [-576, 624, 1600, -1643.25],
+          "children": [],
+          "total_items": 26,
+          "total_bounds": [-576, 624, 1600, -1643.25],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-578, 626, 1602, -1645.25],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 27,
+      "total_bounds": [-576, 624, 1600, -2048],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -2050],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "レイヤー 16",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, -97, 1024, -1823],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, -97, 1024, -1823],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, -95, 1026, -1825],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "配置作成用",
+      "visible": false,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "2-0",
+          "name": "塗り",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 65,
+          "own_counts": {
+            "PathItem": 153,
+            "GroupItem": 32,
+            "CompoundPathItem": 21
+          },
+          "own_bounds": [0, 0, 1024, -1024],
+          "children": [],
+          "total_items": 65,
+          "total_bounds": [0, 0, 1024, -1024],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 1026, -1026],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-1",
+          "name": "枠",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 109,
+          "own_counts": {
+            "PathItem": 109
+          },
+          "own_bounds": [64, -64, 960, -960],
+          "children": [],
+          "total_items": 109,
+          "total_bounds": [64, -64, 960, -960],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, -62, 962, -962],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-2",
+          "name": "ワイヤのコピー",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 56,
+          "own_counts": {
+            "PathItem": 56
+          },
+          "own_bounds": [0, 0, 1024, -1024],
+          "children": [],
+          "total_items": 56,
+          "total_bounds": [0, 0, 1024, -1024],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 1026, -1026],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-3",
+          "name": "レイヤー 12",
+          "visible": true,
+          "locked": true,
+          "printable": true,
+          "own_items": 1,
+          "own_counts": {
+            "PathItem": 1
+          },
+          "own_bounds": [0, 0, 1024, -1024],
+          "children": [],
+          "total_items": 1,
+          "total_bounds": [0, 0, 1024, -1024],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 2, 1026, -1026],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-4",
+          "name": "道路幅",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 22,
+          "own_counts": {
+            "PathItem": 22
+          },
+          "own_bounds": [127.948, -128, 896, -896.052],
+          "children": [],
+          "total_items": 22,
+          "total_bounds": [127.948, -128, 896, -896.052],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [125.948, -126, 898, -898.052],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-5",
+          "name": "導線",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 14,
+          "own_counts": {
+            "PathItem": 14
+          },
+          "own_bounds": [255.912, -255.912, 768.088, -768.088],
+          "children": [],
+          "total_items": 14,
+          "total_bounds": [255.912, -255.912, 768.088, -768.088],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [253.912, -253.912, 770.088, -770.088],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "2-6",
+          "name": "タイル",
+          "visible": false,
+          "locked": true,
+          "printable": true,
+          "own_items": 28,
+          "own_counts": {
+            "PathItem": 28
+          },
+          "own_bounds": [-347, 0, 768, -768],
+          "children": [],
+          "total_items": 28,
+          "total_bounds": [-347, 0, 768, -768],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-349, 2, 770, -770],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 295,
+      "total_bounds": [-347, 0, 1024, -1024]
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-578, 626, 1602, -2050],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

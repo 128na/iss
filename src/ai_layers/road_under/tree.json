@@ -1,0 +1,303 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/road_under.ai",
+  "artboards": [
+    {
+      "name": "アートボード 128",
+      "rect": [0, 768, 2560, -768]
+    },
+    {
+      "name": "アートボード 129",
+      "rect": [-0.5, 768.5, 2560.5, -768.5]
+    }
+  ],
+  "totals": {
+    "layers": 9,
+    "pathItems": 560,
+    "groupItems": 139,
+    "compoundPathItems": 0,
+    "textFrames": 71,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "わく",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 11,
+      "own_counts": {
+        "GroupItem": 11,
+        "PathItem": 11
+      },
+      "own_bounds": [575.95, 687.986, 645.395, 640],
+      "children": [],
+      "total_items": 11,
+      "total_bounds": [575.95, 687.986, 645.395, 640],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [573.95, 689.986, 647.395, 638],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "しま",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [],
+      "total_items": 0,
+      "total_bounds": null
+    },
+    {
+      "path": "2",
+      "name": "レイヤー 16",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 55,
+        "PathItem": 177,
+        "TextFrame": 70
+      },
+      "own_bounds": [-0.5, 768.5, 2560.5, -768.5],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [-0.5, 768.5, 2560.5, -768.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 770.5, 2562.5, -770.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "シールド側壁1",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 24,
+      "own_counts": {
+        "PathItem": 40,
+        "GroupItem": 16
+      },
+      "own_bounds": [-88.125, 696, 2240.201, -352],
+      "children": [],
+      "total_items": 24,
+      "total_bounds": [-88.125, 696, 2240.201, -352],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-90.125, 698, 2242.201, -354],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "エッジ",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 23,
+      "own_counts": {
+        "PathItem": 103,
+        "GroupItem": 20
+      },
+      "own_bounds": [64, 704, 2240, -129],
+      "children": [],
+      "total_items": 23,
+      "total_bounds": [64, 704, 2240, -129],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 706, 2242, -131],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "白塗り",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 23,
+      "own_counts": {
+        "PathItem": 23
+      },
+      "own_bounds": [64, 688, 2496, -128],
+      "children": [],
+      "total_items": 23,
+      "total_bounds": [64, 688, 2496, -128],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 690, 2498, -130],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "側壁",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 30,
+      "own_counts": {
+        "PluginItem": 22,
+        "PathItem": 7,
+        "TextFrame": 1
+      },
+      "own_bounds": [-256, 718.018, 2504.009, -720],
+      "children": [],
+      "total_items": 30,
+      "total_bounds": [-256, 718.018, 2504.009, -720],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-258, 720.018, 2506.009, -722],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "main",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "7-0",
+          "name": "prop",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 0,
+          "own_counts": {},
+          "own_bounds": null,
+          "children": [
+            {
+              "path": "7-0-0",
+              "name": "barrer",
+              "visible": true,
+              "locked": true,
+              "printable": true,
+              "own_items": 9,
+              "own_counts": {
+                "GroupItem": 18,
+                "PathItem": 90
+              },
+              "own_bounds": [-224.5, 130.5, 888.5, -216.5],
+              "children": [],
+              "total_items": 9,
+              "total_bounds": [-224.5, 130.5, 888.5, -216.5],
+              "export": {
+                "artboard_fitted": true,
+                "artboard_rect": [-226.5, 132.5, 890.5, -218.5],
+                "png_scale_percent": 100,
+                "png": true,
+                "pdf": true
+              }
+            }
+          ],
+          "total_items": 9,
+          "total_bounds": [-224.5, 130.5, 888.5, -216.5]
+        },
+        {
+          "path": "7-1",
+          "name": "rg 0120",
+          "visible": false,
+          "locked": false,
+          "printable": true,
+          "own_items": 30,
+          "own_counts": {
+            "PluginItem": 10,
+            "GroupItem": 19,
+            "PathItem": 81
+          },
+          "own_bounds": [64, 336, 960, -1759.969],
+          "children": [],
+          "total_items": 30,
+          "total_bounds": [64, 336, 960, -1759.969],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [62, 338, 962, -1761.969],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "7-2",
+          "name": "rg 1200",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 28,
+          "own_counts": {
+            "PluginItem": 28
+          },
+          "own_bounds": [63.342, 672, 2496, -159.969],
+          "children": [],
+          "total_items": 28,
+          "total_bounds": [63.342, 672, 2496, -159.969],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [61.342, 674, 2498, -161.969],
+            "png_scale_percent": 100,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 67,
+      "total_bounds": [-224.5, 672, 2496, -1759.969]
+    },
+    {
+      "path": "8",
+      "name": "ベースタイル",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 28,
+      "own_counts": {
+        "PathItem": 28
+      },
+      "own_bounds": [64, 672, 2496, -160],
+      "children": [],
+      "total_items": 28,
+      "total_bounds": [64, 672, 2496, -160],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 674, 2498, -162],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-258, 770.5, 2562.5, -1761.969],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

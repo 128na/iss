@@ -1,0 +1,165 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/crossing.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2560]
+    }
+  ],
+  "totals": {
+    "layers": 6,
+    "pathItems": 1427,
+    "groupItems": 313,
+    "compoundPathItems": 0,
+    "textFrames": 8,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "temae",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 72,
+      "own_counts": {
+        "GroupItem": 120,
+        "PathItem": 528
+      },
+      "own_bounds": [114, -64, 910, -1437],
+      "children": [],
+      "total_items": 72,
+      "total_bounds": [114, -64, 910, -1437],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [112, -62, 912, -1439],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "機器",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 121,
+      "own_counts": {
+        "GroupItem": 145,
+        "PathItem": 585
+      },
+      "own_bounds": [-39, 30, 1024, -1472],
+      "children": [],
+      "total_items": 121,
+      "total_bounds": [-39, 30, 1024, -1472],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-41, 32, 1026, -1474],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "線路",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 24,
+      "own_counts": {
+        "GroupItem": 24,
+        "PathItem": 48
+      },
+      "own_bounds": [92.5, -111.75, 931.5, -1423.25],
+      "children": [],
+      "total_items": 24,
+      "total_bounds": [92.5, -111.75, 931.5, -1423.25],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [90.5, -109.75, 933.5, -1425.25],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "ふみ陰影",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 72,
+      "own_counts": {
+        "PathItem": 72
+      },
+      "own_bounds": [72, -102, 952, -1434],
+      "children": [],
+      "total_items": 72,
+      "total_bounds": [72, -102, 952, -1434],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [70, -100, 954, -1436],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "ふみ塗り",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 114,
+      "own_counts": {
+        "PathItem": 138,
+        "GroupItem": 24
+      },
+      "own_bounds": [64, -96, 960, -1440],
+      "children": [],
+      "total_items": 114,
+      "total_bounds": [64, -96, 960, -1440],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -94, 962, -1442],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "TextFrame": 8,
+        "PathItem": 56
+      },
+      "own_bounds": [-0.5, 0.5, 1024.5, -1024.5],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [-0.5, 0.5, 1024.5, -1024.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 1026.5, -1026.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-41, 32, 1026.5, -1474],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

@@ -1,0 +1,73 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/depot.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -1024]
+    }
+  ],
+  "totals": {
+    "layers": 2,
+    "pathItems": 167,
+    "groupItems": 11,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "レイヤー 2",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 6,
+      "own_counts": {
+        "GroupItem": 11,
+        "PathItem": 166
+      },
+      "own_bounds": [64, -160, 960, -480],
+      "children": [],
+      "total_items": 6,
+      "total_bounds": [64, -160, 960, -480],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -158, 962, -482],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "レイヤー 1",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -1024],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -1024],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -1026],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2, 2, 1026, -1026],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

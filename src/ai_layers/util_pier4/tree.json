@@ -1,0 +1,118 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_pier4.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -2048]
+    }
+  ],
+  "totals": {
+    "layers": 4,
+    "pathItems": 306,
+    "groupItems": 15,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 1
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "grid",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -2048],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -2048],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -2050],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "ブロック",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 167,
+      "own_counts": {
+        "PathItem": 199,
+        "GroupItem": 15
+      },
+      "own_bounds": [-94.347, -360, 960.281, -2016],
+      "children": [],
+      "total_items": 167,
+      "total_bounds": [-94.347, -360, 960.281, -2016],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-96.347, -358, 962.281, -2018],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "配置",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 107,
+      "own_counts": {
+        "PathItem": 106,
+        "PlacedItem": 1
+      },
+      "own_bounds": [-421, -147, 960, -1697],
+      "children": [],
+      "total_items": 107,
+      "total_bounds": [-421, -147, 960, -1697],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-423, -145, 962, -1699],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "memo",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PluginItem": 1
+      },
+      "own_bounds": [256, -384, 512, -512],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [256, -384, 512, -512],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [254, -382, 514, -514],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-423, 2, 1026, -2050],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

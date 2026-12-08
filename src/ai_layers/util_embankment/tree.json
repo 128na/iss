@@ -1,0 +1,248 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_embankment.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 3072, -2048]
+    }
+  ],
+  "totals": {
+    "layers": 10,
+    "pathItems": 303,
+    "groupItems": 0,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "暗",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 32,
+      "own_counts": {
+        "PathItem": 32
+      },
+      "own_bounds": [64, -128, 3008, -2000],
+      "children": [],
+      "total_items": 32,
+      "total_bounds": [64, -128, 3008, -2000],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -126, 3010, -2002],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "明",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 32,
+      "own_counts": {
+        "PathItem": 32
+      },
+      "own_bounds": [320, -160, 2752, -2000],
+      "children": [],
+      "total_items": 32,
+      "total_bounds": [320, -160, 2752, -2000],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [318, -158, 2754, -2002],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "法面5",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PluginItem": 64
+      },
+      "own_bounds": [64, -121.999, 3021.335, -2043.334],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [64, -121.999, 3021.335, -2043.334],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -119.999, 3023.335, -2045.334],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "法面4",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PluginItem": 64
+      },
+      "own_bounds": [58.666, -116.666, 3013.377, -2043.158],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [58.666, -116.666, 3013.377, -2043.158],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [56.666, -114.666, 3015.377, -2045.158],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "法面3",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PluginItem": 64
+      },
+      "own_bounds": [57.707, -122.528, 3014.615, -2037.263],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [57.707, -122.528, 3014.615, -2037.263],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [55.707, -120.528, 3016.615, -2039.263],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "法面2",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PluginItem": 64
+      },
+      "own_bounds": [53.333, -122, 3021.329, -2043.334],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [53.333, -122, 3021.329, -2043.334],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [51.333, -120, 3023.329, -2045.334],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "法面1",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 64,
+      "own_counts": {
+        "PluginItem": 64
+      },
+      "own_bounds": [64, -122, 3013.335, -2011.334],
+      "children": [],
+      "total_items": 64,
+      "total_bounds": [64, -122, 3013.335, -2011.334],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -120, 3015.335, -2013.334],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "7",
+      "name": "ベース",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 186,
+      "own_counts": {
+        "PathItem": 186
+      },
+      "own_bounds": [64, -128, 3008, -2016],
+      "children": [],
+      "total_items": 186,
+      "total_bounds": [64, -128, 3008, -2016],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, -126, 3010, -2018],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "8",
+      "name": "テクスチャ",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 50,
+      "own_counts": {
+        "PathItem": 50
+      },
+      "own_bounds": [0, 1858, 964, 144],
+      "children": [],
+      "total_items": 50,
+      "total_bounds": [0, 1858, 964, 144],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 1860, 966, 142],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "9",
+      "name": "grid",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 3,
+      "own_counts": {
+        "PathItem": 3
+      },
+      "own_bounds": [-0.083, 0, 3072, -2048],
+      "children": [],
+      "total_items": 3,
+      "total_bounds": [-0.083, 0, 3072, -2048],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.083, 2, 3074, -2050],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.083, 1860, 3074, -2050],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

@@ -1,0 +1,194 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/road_sign1.ai",
+  "artboards": [
+    {
+      "name": "アートボード 128",
+      "rect": [0, 768, 1024, -4864]
+    }
+  ],
+  "totals": {
+    "layers": 5,
+    "pathItems": 74,
+    "groupItems": 35,
+    "compoundPathItems": 3,
+    "textFrames": 38,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "wire",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 768, 1024, -4608],
+      "children": [
+        {
+          "path": "0-0",
+          "name": "No.",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 6,
+          "own_counts": {
+            "TextFrame": 6
+          },
+          "own_bounds": [0, 666.441, 971.662, -4560.832],
+          "children": [],
+          "total_items": 6,
+          "total_bounds": [0, 666.441, 971.662, -4560.832],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-2, 668.441, 973.662, -4562.832],
+            "png_scale_percent": 78.298,
+            "png": true,
+            "pdf": true
+          }
+        }
+      ],
+      "total_items": 7,
+      "total_bounds": [0, 768, 1024, -4608],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 770, 1026, -4610],
+        "png_scale_percent": 76.134,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "texture",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 22,
+      "own_counts": {
+        "GroupItem": 26,
+        "PathItem": 55,
+        "TextFrame": 32
+      },
+      "own_bounds": [-288, 768, -32, -4864],
+      "children": [],
+      "total_items": 22,
+      "total_bounds": [-288, 768, -32, -4864],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-290, 770, -30, -4866],
+        "png_scale_percent": 72.676,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "標識",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 72,
+      "own_counts": {
+        "PluginItem": 70,
+        "GroupItem": 6,
+        "PathItem": 10
+      },
+      "own_bounds": [64, 608, 960, -4832],
+      "children": [],
+      "total_items": 72,
+      "total_bounds": [64, 608, 960, -4832],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [62, 610, 962, -4834],
+        "png_scale_percent": 75.239,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "路面",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 0,
+      "own_counts": {},
+      "own_bounds": null,
+      "children": [
+        {
+          "path": "3-0",
+          "name": "lines",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 4,
+          "own_counts": {
+            "GroupItem": 3,
+            "CompoundPathItem": 3,
+            "PathItem": 1
+          },
+          "own_bounds": [-288, 1280, -32, -5680],
+          "children": [],
+          "total_items": 4,
+          "total_bounds": [-288, 1280, -32, -5680],
+          "export": {
+            "artboard_fitted": true,
+            "artboard_rect": [-290, 1282, -30, -5682],
+            "png_scale_percent": 58.817,
+            "png": true,
+            "pdf": true
+          }
+        },
+        {
+          "path": "3-1",
+          "name": "base",
+          "visible": true,
+          "locked": false,
+          "printable": true,
+          "own_items": 0,
+          "own_counts": {},
+          "own_bounds": null,
+          "children": [],
+          "total_items": 0,
+          "total_bounds": null
+        }
+      ],
+      "total_items": 4,
+      "total_bounds": [-288, 1280, -32, -5680]
+    },
+    {
+      "path": "4",
+      "name": "road",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 4,
+      "own_counts": {
+        "PathItem": 4
+      },
+      "own_bounds": [0, 768, 1024, -4864],
+      "children": [],
+      "total_items": 4,
+      "total_bounds": [0, 768, 1024, -4864],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 770, 1026, -4866],
+        "png_scale_percent": 72.676,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-290, 1282, 1026, -5682],
+    "png_scale_percent": 58.817,
+    "png": true
+  },
+  "errors": []
+}

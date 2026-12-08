@@ -1,0 +1,96 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/rail_bridge.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 2048, -1024]
+    }
+  ],
+  "totals": {
+    "layers": 3,
+    "pathItems": 141,
+    "groupItems": 23,
+    "compoundPathItems": 0,
+    "textFrames": 36,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "レイヤー 3",
+      "visible": true,
+      "locked": false,
+      "printable": true,
+      "own_items": 2,
+      "own_counts": {
+        "PathItem": 2
+      },
+      "own_bounds": [255.875, 0.125, 512.125, -256.125],
+      "children": [],
+      "total_items": 2,
+      "total_bounds": [255.875, 0.125, 512.125, -256.125],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [253.875, 2.125, 514.125, -258.125],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "コンクリ部分",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 30,
+      "own_counts": {
+        "PathItem": 30
+      },
+      "own_bounds": [128, -352, 1984, -906.828],
+      "children": [],
+      "total_items": 30,
+      "total_bounds": [128, -352, 1984, -906.828],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [126, -350, 1986, -908.828],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "レイヤー 1",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 122,
+      "own_counts": {
+        "PathItem": 109,
+        "TextFrame": 36,
+        "GroupItem": 23
+      },
+      "own_bounds": [-0.5, 0.5, 2048.5, -1024.5],
+      "children": [],
+      "total_items": 122,
+      "total_bounds": [-0.5, 0.5, 2048.5, -1024.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2.5, 2.5, 2050.5, -1026.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-2.5, 2.5, 2050.5, -1026.5],
+    "png_scale_percent": 100,
+    "png": true
+  },
+  "errors": []
+}

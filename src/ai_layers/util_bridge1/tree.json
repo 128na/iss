@@ -1,0 +1,185 @@
+{
+  "source": "E:/addon_dev/refs/iss/src/ai/util_bridge1.ai",
+  "artboards": [
+    {
+      "name": "アートボード 1",
+      "rect": [0, 0, 1024, -4096]
+    }
+  ],
+  "totals": {
+    "layers": 7,
+    "pathItems": 635,
+    "groupItems": 17,
+    "compoundPathItems": 0,
+    "textFrames": 0,
+    "symbolItems": 0,
+    "rasterItems": 0,
+    "placedItems": 0
+  },
+  "layers": [
+    {
+      "path": "0",
+      "name": "レイヤー 7",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "GroupItem": 2,
+        "PathItem": 4
+      },
+      "own_bounds": [54, -2160, 74, -2229],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [54, -2160, 74, -2229],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [52, -2158, 76, -2231],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "1",
+      "name": "ケーブル 前",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 88,
+      "own_counts": {
+        "PathItem": 88
+      },
+      "own_bounds": [99.5, -147.5, 924.5, -1744.5],
+      "children": [],
+      "total_items": 88,
+      "total_bounds": [99.5, -147.5, 924.5, -1744.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [97.5, -145.5, 926.5, -1746.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "2",
+      "name": "主塔",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 14,
+      "own_counts": {
+        "GroupItem": 14,
+        "PathItem": 56
+      },
+      "own_bounds": [88, -137, 936, -1732],
+      "children": [],
+      "total_items": 14,
+      "total_bounds": [88, -137, 936, -1732],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [86, -135, 938, -1734],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "3",
+      "name": "ケーブル 後",
+      "visible": true,
+      "locked": true,
+      "printable": true,
+      "own_items": 88,
+      "own_counts": {
+        "PathItem": 88
+      },
+      "own_bounds": [63.5, -143.5, 960.5, -1712.5],
+      "children": [],
+      "total_items": 88,
+      "total_bounds": [63.5, -143.5, 960.5, -1712.5],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [61.5, -141.5, 962.5, -1714.5],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "4",
+      "name": "路盤",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 18,
+      "own_counts": {
+        "PathItem": 20,
+        "GroupItem": 1
+      },
+      "own_bounds": [-188, 6, 1024, -2006],
+      "children": [],
+      "total_items": 18,
+      "total_bounds": [-188, 6, 1024, -2006],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-190, 8, 1026, -2008],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "5",
+      "name": "レイヤー 6",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 1,
+      "own_counts": {
+        "PathItem": 1
+      },
+      "own_bounds": [0, 0, 1024, -4096],
+      "children": [],
+      "total_items": 1,
+      "total_bounds": [0, 0, 1024, -4096],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-2, 2, 1026, -4098],
+        "png_scale_percent": 99.902,
+        "png": true,
+        "pdf": true
+      }
+    },
+    {
+      "path": "6",
+      "name": "base",
+      "visible": false,
+      "locked": true,
+      "printable": true,
+      "own_items": 378,
+      "own_counts": {
+        "PathItem": 378
+      },
+      "own_bounds": [0.399, -144, 1024, -2447.952],
+      "children": [],
+      "total_items": 378,
+      "total_bounds": [0.399, -144, 1024, -2447.952],
+      "export": {
+        "artboard_fitted": true,
+        "artboard_rect": [-1.601, -142, 1026, -2449.952],
+        "png_scale_percent": 100,
+        "png": true,
+        "pdf": true
+      }
+    }
+  ],
+  "all": {
+    "artboard_fitted": true,
+    "artboard_rect": [-190, 8, 1026, -4098],
+    "png_scale_percent": 99.756,
+    "png": true
+  },
+  "errors": []
+}
